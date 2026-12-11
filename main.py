@@ -1,7 +1,8 @@
 """Restart Required entry: write the one honest popup line to /output/entry.txt.
 
 The line is 181 characters, within the 199-character limit, written for
-the moment the popup appears over 40 unsaved tabs mid-work.
+the moment the popup appears over 40 unsaved tabs mid-work. Revised
+after the first check: same line, clearer note on why it lands.
 """
 
 import os
